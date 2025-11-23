@@ -1,0 +1,12 @@
+## This file must *NOT* be checked into Version Control Systems,
+# as it contains information specific to your local configuration.
+#
+# Location of the Android SDK. This is automatically created by Android Studio.
+# Rename this file to 'local.properties' and update the path below.
+#
+# For Mac/Linux:
+# sdk.dir=/Users/USERNAME/Library/Android/sdk
+#
+# For Windows:
+# sdk.dir=C\:\\Users\\USERNAME\\AppData\\Local\\Android\\sdk
+
